@@ -52,7 +52,6 @@ def menu_jogadores(JOGADORES):
         for i in range(2):
             JOGADORES[i]["nome"] = nomes[i]
 
-        # Sai do menu apenas se Enter for pressionado e ambos os nomes preenchidos
         keys = pygame.key.get_pressed()
         if keys[pygame.K_RETURN] and all(len(nome.strip()) > 0 for nome in nomes):
             pygame.time.wait(200)  # evita múltiplos enters
